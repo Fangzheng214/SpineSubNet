@@ -220,12 +220,7 @@ Outputs: per-case CSV, per-label/per-rater summary, wide-format table, JSON summ
 
 If this repository is useful for your work, please cite the associated paper:
 
-```bibtex
-@article{topospinenet2026,
-  title   = {A Knowledge Distillation Framework and Large-Scale Dataset for CT Segmentation of Lumbar Substructure},
-  year    = {2026}
-}
-```
+Xu, F., Xiang, Q., Xia, X. et al. A large-scale CT dataset for lumbar vertebral substructure segmentation. Sci Data (2026). https://doi.org/10.1038/s41597-026-07986-7
 
 ## License
 
